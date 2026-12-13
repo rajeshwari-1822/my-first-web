@@ -1,0 +1,12 @@
+header{
+    background-color: #eef3f7;
+    text-align: center;
+}
+nav{
+    text-align: center;
+}
+body{
+    background-image: url("garden.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}

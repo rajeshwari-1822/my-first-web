@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Event</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <header>
+        <h1>Event of My Garden</h1><hr><nav> <a href="login.html">Login</a></nav>
+    </header>
+     <nav>
+            <a href="index.html">Home</a> |
+            <a href="about.html">About</a> |
+            <a href="pet.html">pet details</a> 
+        </nav>
+    <body>
+        <form action="submit_event.php" method="post">
+            <label for="event_name">Event Name:</label>
+            <input type="text" id="event_name" name="event_name" required><br><br>
+            
+            <label for="event_date">Event Date:</label>
+            <input type="date" id="event_date" name="event_date" required><br><br>
+            
+            <label for="event_time">Event Time:</label>
+            <input type="time" id="event_time" name="event_time" required><br><br>
+            
+            <label for="event_location">Event Location:</label>
+            <input type="text" id="event_location" name="event_location" required><br><br>
+        
+            <label>name:</label>
+            <input type="text" name="name" required><br><br>
+            <label>email:</label>               
+            <input type="email" name="email" required><br><br>
+            <label>message:</label>     
+            <textarea name="message" required></textarea><br><br>
+            <input type="submit" value="Submit">        
+        </form>
+        
+           
+    </body>
+        
+
+
+</html>
